@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="street-style-caption-kit"
+version="0.1.0"
+description="Safe, platform-specific outfit captions, titles and hashtags for short-form fashion creators"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Hubaib"}]
+keywords=["captions","hashtags","tiktok","youtube-shorts","instagram","fashion"]
+[project.scripts]
+street-style-caption-kit="street_style_caption_kit.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
